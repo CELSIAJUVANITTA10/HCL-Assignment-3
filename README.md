@@ -1,4 +1,2 @@
-\## Description
-
-A simple Java application to manage student records.
-
+## Description
+A Java application developed to manage student names, departments, and records.
